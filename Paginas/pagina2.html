@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="../style.css">
+    <title>Document</title>
+</head>
+<body>
+    <!--tabelas-->
+<table border="1">
+    <tr align="CENTEr">
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+    </tr>
+    
+    <tr align="CENTEr">
+        <td>carro grande</td>   
+        <td>moto</td>   
+        <td>aviao</td>   
+    </tr>
+ 
+    <tr align="CENTEr">
+        <td>carro pequeno</td>   
+        <td>moto</td>   
+        <td>aviao</td>   
+    </tr>
+ 
+    <tr align="CENTEr">
+        <td>carro</td>   
+        <td>moto</td>   
+        <td>aviao</td>   
+    </tr>
+</table>
+
+<!--formulario-->
+<form action="arquivo.sql" method="post">
+    <h1>formulario</h1>
+    <p>Nome: <input type="text" placeholder="escteva seu nome" size="50"></p>
+    <p>Telefone: <input type="tel" maxlength="14" placeholder="(00)0000-0000"/></p>
+    <p>Data de Nascimento<input type="date" name="DataNascimentp"></p>
+    <p>senha: <input type="password" maxlength="8"> <small> ate 8 caracteres</small></p>
+    <p>Email <input type="email" name="email"></p>
+    <p>idade: <input type="number"></p>
+    <p>comentarios: <textarea rows="20" cols="15"> 
+    </textarea></p>
+    <br>
+    <br>
+    <br>
+    <!--estrutura de opcoes-->
+    <p> Genero:
+    <input type="radio" name="Genero" value="Feminino"/> Feminino
+    <input type="radio" name="Genero" value="Masuclino"/> Masuclino
+    <input type="radio" name="Genero" value="Outros"/> Outros
+    </p>
+
+<!--estrutura de seleçao-->
+    <p> estado de nascimento
+        <select>
+            <option></option>
+            <option value="DF">DF</option>
+            <option value="BH">BH</option>
+            <option value="GO">GO</option>
+            <option value="MG">MG</option>
+        </select>
+    </p>    
+    <!--estrutura de check box-->
+    <p>
+        <input type="checkbox" name="termos"/>
+        Aceito toods os termos desse formulario!!
+     <br>
+     <br>
+        <input type="checkbox" name="termos"/>
+        Aceito o contraro de LGPD?
+    </p>
+    <br>
+    <input type="reset" name="reset"/>
+    <input type="submit" name="" submit ="">
+</form>
+<br>
+<br>
+<br>
+<!--estrutura de fieldset-->
+<fieldset>
+    <legend> formulari central</legend>
+    <label>Nome: <input type="text"></label>
+    <label>CPF: <input type="text"></label>
+
+</fieldset>
+</body>
+</html>
